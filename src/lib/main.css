@@ -1,0 +1,93 @@
+:root {
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+    --primary: #2b889b;
+    --bg-primary: #083e49;
+}
+body {
+    margin: 1.5em 0 2em 2em;
+}
+
+.montserrat-text {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.jetbrains-mono-text {
+    font-family: "JetBrains Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container {
+    margin: 2em 2em;
+    border: 1px solid var(--primary);
+    padding: 1.2em 1.2em;
+}
+
+
+.nav {
+    display: flex;
+    gap : 1.5em;
+}
+
+.nav > * {
+    text-decoration: none;
+    color : white;
+    border: 1px solid var(--primary);
+    border-width: 2px;
+    padding: 0.25em 0.5em;
+    transition: background-color;
+}
+
+.nav > *:hover {
+    background-color: var(--primary);
+    transition: background-color ease-in-out 0.2s;
+
+}
+
+a.active {
+    background-color: var(--primary);
+}
+
+.code_intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    align-items: start;
+    justify-content: space-evenly;
+}
+
+.main_container > p {
+    line-height: 1.2cm;
+}
+
+.playground {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.playground > input {
+    grid-row: 3;
+    grid-column: 1;
+    width: 50%;
+    height: 1.25em;
+    font-size: medium;
+}
+
+.playground > div {
+    grid-row: 2;
+    margin: 1.25em 0;
+}
+
+.permissions {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--primary);
+    border-radius: 20px;
+    padding: 20px 10px;
+    grid-column: 1;
+}
