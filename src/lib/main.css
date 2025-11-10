@@ -1,10 +1,16 @@
 :root {
     box-sizing: border-box;
-    background-color: black;
-    color: white;
+    background-color: #03171b;
+    color: #e3e3e3;
     --primary: #2b889b;
     --bg-primary: #083e49;
+    --bg-warn: #852139;
 }
+
+.warn {
+    background-color: var(--bg-warn);
+}
+
 body {
     margin: 1.5em 0 2em 2em;
 }
@@ -23,6 +29,13 @@ body {
     font-style: normal;
 }
 
+.jetbrains-mono-text-smaller {
+    font-family: "JetBrains Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: medium;
+    font-style: normal;
+}
 .container {
     margin: 2em 2em;
     border: 1px solid var(--primary);
@@ -42,6 +55,7 @@ body {
     border-width: 2px;
     padding: 0.25em 0.5em;
     transition: background-color;
+    font-size: smaller;
 }
 
 .nav > *:hover {
@@ -71,23 +85,96 @@ a.active {
     grid-template-columns: repeat(3, 1fr);
 }
 
-.playground > input {
+.command {
+    grid-row: 2;
+    grid-column: 1;
+    margin: 2em 0;
+    font-size: large;
+    font-weight: 500;
+    padding: 10px 10px;
+    align-items: center;
+}
+
+.result {
+    grid-row: 1;
+    align-items: center;
+    align-content: center;
+}
+
+.divider {
+    width: 100%;
+    grid-column: 1 / 4;
+    height: 2px;
+    background-color: white;
+    opacity: 0.6;
+    grid-row: 2;
+}
+/* .playground > input {
     grid-row: 3;
     grid-column: 1;
     width: 50%;
     height: 1.25em;
     font-size: medium;
-}
+} */
 
-.playground > div {
+/* .playground > div {
     grid-row: 2;
     margin: 1.25em 0;
-}
+} */
 
 .permissions {
-    background-color: var(--bg-primary);
+    background-color: var(--bg-primary);    
     border: 1px solid var(--primary);
     border-radius: 20px;
-    padding: 20px 10px;
+    padding: 10px 10px;
     grid-column: 1;
+    grid-row: 3;
+    font-size: small;
+    width: fit-content;
+}
+
+.permission-input {
+    text-decoration: none;
+    border: none;
+    border-radius: 0.25em;
+    max-width: 50px;
+    background-color: var(--bg-primary);
+    font-size: large;
+    font-weight: 500;
+}
+
+
+.permission-input:active, .permission-input:focus {
+    border-color: var(--bg-primary);
+}
+
+.flash {
+    animation: flash 1s ease-in-out;
+}
+
+@keyframes flash {
+    from {
+        background-color: var(--primary);
+        color: black;
+    }
+    50% {
+        color: inherit;
+        background-color: var(--bg-primary);
+    }
+    to {
+        background-color: transparent;
+        color: inherit;
+    }
+}
+
+
+.description {
+    line-height: 0.6cm;
+}
+
+.info-panel {
+    line-height: 0.6cm;
+    display: flex;
+    flex-direction: column;
+    font-size: medium;
 }

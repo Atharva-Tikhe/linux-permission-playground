@@ -20,7 +20,7 @@
 	<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </svelte:head>
 
-<nav class = "nav">
+<nav class = "nav montserrat-text">
 	<a href="/" class="active" onclick={addActive}>Playground</a>
 	<a href="/info" onclick={addActive}>Info</a>
 	<a href="/about" onclick={addActive}>About Author</a>
